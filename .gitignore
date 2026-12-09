@@ -1,0 +1,10 @@
+# İmza anahtarı asla repoya girmez
+*.keystore
+*.jks
+*.idsig
+# Derleme çıktısı Releases sayfasında
+*.apk
+.idea/
+.gradle/
+build/
+local.properties
